@@ -1,16 +1,44 @@
-/* Здесь вы напишете основную часть стилей страницы.
-
-Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
-✦ like-icon — для svg-иконки анимированного сердца
-✦ card__like-button — для кнопки Like рядом с иконкой
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
-✦ button__text — для обозначения текстового элемента внутри кнопки
-
-*/
-
-.page {
-  min-inline-size: 320px;
-  min-block-size: 100dvb;
-}
+.page{min-inline-size:320px;min-block-size:100dvb;color:var(--text-color);font-family:var(--font-main);font-variation-settings:"wght" var(--weight-text);background-color:#e7e7e7;background-image:var(--page-gradient);background-size:cover;background-attachment:fixed}
+.content-width{inline-size:var(--content-width);margin-inline:auto}
+.header{min-block-size:clamp(327px,50vw,368px);margin-block:clamp(100px,16vw,136px) clamp(100px,16vw,100px);padding:clamp(100px,15vw,130px) 12px 25px;border:2px solid #000;background:#e7e7e7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center}
+.header__logo{font-family:var(--font-accent);font-size:clamp(40px,8vw,65px);line-height:1;text-decoration:none;letter-spacing:-.08em}
+.header__subtitle{font-family:var(--font-accent);font-size:clamp(10px,2vw,14px);line-height:1.5;text-transform:uppercase}
+.main{padding-block-end:100px}
+.cards{display:grid;gap:50px}
+.card{border:2px solid #000;background:#e7e7e7}
+.card__title{padding:4px 10px;font-size:18px;line-height:1.2;font-variation-settings:"wght" var(--weight-title)}
+.card__image-wrap{position:relative;overflow:hidden;border-block:2px solid #000;aspect-ratio:700/420}
+.card__image{inline-size:100%;block-size:100%;object-fit:cover}
+.card__label{position:absolute;inset-block-start:25px;inset-inline-end:25px;max-inline-size:80%;font-family:var(--font-accent);font-size:14px;line-height:1.4;text-transform:uppercase;opacity:.5;mix-blend-mode:hard-light;color:#fff}
+@supports((-webkit-text-stroke:1px #fff) or (text-stroke:1px #fff)){.card__label{-webkit-text-stroke:1px var(--stroke-color);text-stroke:1px var(--stroke-color)}}
+@supports not ((-webkit-text-stroke:1px #fff) or (text-stroke:1px #fff)){.card__label{text-shadow:1px 1px 0 var(--stroke-color),-1px -1px 0 var(--stroke-color),1px -1px 0 var(--stroke-color),-1px 1px 0 var(--stroke-color)}}
+.card__body{padding:25px;display:grid;gap:25px;font-size:18px;line-height:1.3}
+.card__actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding:0 25px 25px}
+.card__icon-button{inline-size:38px;block-size:38px;display:grid;place-items:center;padding:0;border:2px solid transparent;background:transparent;cursor:pointer;transition:border-color .3s ease}
+.card__icon-button:focus-visible{outline:none;border-color:var(--accent-color)}
+.like-icon{inline-size:36px;overflow:visible}
+.button{position:relative;isolation:isolate;overflow:hidden;min-block-size:38px;padding:8px 14px;border:2px solid #000;background:#fff;color:var(--button-text-color);font-family:var(--font-accent);font-size:12px;line-height:1.2;cursor:pointer}
+.button::before{content:"";position:absolute;inset:0;z-index:0;background:#000;transform:translateX(-101%);transition:transform .5s ease-in-out}
+.button:hover::before{transform:translateX(0)}
+.button__text{position:relative;z-index:1;color:#fff;mix-blend-mode:difference}
+.button:focus-visible{outline:none;box-shadow:2px 2px 0 var(--accent-color);transition:box-shadow .3s ease}
+.footer{display:flex;justify-content:center;margin-block-start:50px}
+.save-button{min-block-size:55px;display:flex;align-items:center;justify-content:center;gap:8px}
+.save-button__icon{position:relative;z-index:1;inline-size:21px;block-size:21px;color:#fff;mix-blend-mode:difference}
+.filter-warm{filter:sepia(.25) saturate(1.2)}
+.filter-step{filter:contrast(1.2) saturate(.8)}
+.filter-cool{filter:hue-rotate(12deg) contrast(1.1)}
+.filter-orbit{filter:saturate(.7) hue-rotate(20deg)}
+.filter-green{filter:grayscale(.2) contrast(1.15)}
+.filter-sunset{filter:sepia(.35) hue-rotate(-12deg)}
+.filter-grid{filter:invert(.08) saturate(1.25)}
+.filter-finale{filter:contrast(1.2) saturate(1.35) hue-rotate(-8deg)}
+.dialog{position:fixed;inset:0;margin:auto;inline-size:min(353px,calc(100% - 40px));padding:30px;border:2px solid #000;background:#e7e7e7;color:#000}
+.dialog:not([open]){display:none}
+.dialog[open]{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:20px}
+.dialog::backdrop{background:rgb(0 0 0/.75)}
+.dialog__content{display:contents}
+.dialog__icon{inline-size:39px;block-size:39px}
+.dialog__text{font-family:var(--font-accent);font-size:14px;line-height:1.5}
+.dialog__button{grid-column:1/-1;inline-size:100%;min-block-size:38px}
+@media(width <= 375px){.header{min-block-size:327px;margin-block:100px;padding:100px 12px 25px}.header__logo{font-size:clamp(40px,13vw,49px)}.card__title{font-size:18px}.card__body{padding:25px 25px 25px;font-size:18px}.card__label{inset-block-start:25px;inset-inline-end:11px;font-size:14px}.footer{margin-block-start:50px}.save-button{inline-size: min(100%,306px);min-block-size:84px;flex-direction:column}.dialog[open]{padding:30px 20px;gap:20px}.dialog__text{font-size:14px}}

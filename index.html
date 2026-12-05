@@ -1,18 +1,82 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Закрывающий тег</title>
-    <link rel="stylesheet" href="./fonts/fonts.css" />
-    <link rel="stylesheet" href="./styles/variables.css" />
-    <link rel="stylesheet" href="./styles/globals.css" />
-    <link rel="stylesheet" href="./styles/style.css" />
-    <link rel="stylesheet" href="./styles/animations.css" />
-  </head>
-  <body class="page">
-    <header class="header"></header>
-    <main></main>
-    <script src="./scripts/like.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e7e7e7">
+  <meta name="description" content="Восемь заметок о пути обучения и маленьких победах.">
+  <title>Закрывающий тег — заметки о пути</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./fonts/fonts.css">
+  <link rel="stylesheet" href="./styles/variables.css">
+  <link rel="stylesheet" href="./styles/globals.css">
+  <link rel="stylesheet" href="./styles/style.css">
+  <link rel="stylesheet" href="./styles/animations.css">
+</head>
+<body class="page">
+  <header class="header content-width">
+    <a class="header__logo" href="#top" aria-label="На главную">&lt;/HTML&gt;</a>
+    <p class="header__subtitle">сохраняем моменты<br>и продолжаем путь</p>
+  </header>
+  <main class="main content-width" id="top">
+    <h1 class="visually-hidden">Закрывающий тег — мой путь в вёрстке</h1>
+    <section class="cards" aria-label="Восемь моментов обучения">
+      <article class="card">
+        <h2 class="card__title">Первый шаг</h2>
+        <div class="card__image-wrap"><img class="card__image filter-warm" src="./images/moment-1.svg" alt="Розовые концентрические круги на тёплом фоне" loading="lazy"><span class="card__label">начало</span></div>
+        <div class="card__body"><p>Сначала всё кажется незнакомым: новые термины, инструменты и правила. Но первый работающий элемент уже доказывает, что двигаться дальше возможно.</p><p>Главное открытие этого этапа — большой путь складывается из небольших действий.</p></div>
+        <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить отметку «нравится»"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M19.5 33S2 22.2 2 11.5C2 2.5 13 0 19.5 9 26 0 37 2.5 37 11.5 37 22.2 19.5 33 19.5 33Z" fill="none" stroke="currentColor" stroke-width="2"/><path class="main-body" d="M19.5 30S4 20 4 11.5C4 4 13 2 19.5 11 26 2 35 4 35 11.5 35 20 19.5 30 19.5 30Z" fill="transparent"/><path class="core" d="M19.5 25C14 21 7 15 9 9c2-5 7-3 10.5 2C23 6 30 4 31 10c1 6-7 12-11.5 15Z" fill="transparent"/></g><path class="sparks" d="M19 1v-1M2 5 0 3M37 5l2-2" stroke="currentColor" stroke-width="2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">Ошибки — часть процесса</h2>
+        <div class="card__image-wrap"><img class="card__image filter-step" src="./images/moment-2.svg" alt="Лестница из ступеней на золотистом фоне" loading="lazy"><span class="card__label">практика</span></div>
+        <div class="card__body"><p>Не всё получается с первого раза. Иногда приходится возвращаться к коду, искать причину и пробовать другой подход.</p><p>Постепенно ошибка перестаёт быть тупиком и становится подсказкой, куда посмотреть внимательнее.</p></div>
+        <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить отметку «нравится»"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M19.5 33S2 22.2 2 11.5C2 2.5 13 0 19.5 9 26 0 37 2.5 37 11.5 37 22.2 19.5 33 19.5 33Z" fill="none" stroke="currentColor" stroke-width="2"/><path class="main-body" d="M19.5 30S4 20 4 11.5C4 4 13 2 19.5 11 26 2 35 4 35 11.5 35 20 19.5 30 19.5 30Z" fill="transparent"/><path class="core" d="M19.5 25C14 21 7 15 9 9c2-5 7-3 10.5 2C23 6 30 4 31 10c1 6-7 12-11.5 15Z" fill="transparent"/></g><path class="sparks" d="M19 1v-1M2 5 0 3M37 5l2-2" stroke="currentColor" stroke-width="2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">Когда всё складывается</h2>
+        <div class="card__image-wrap"><img class="card__image filter-cool" src="./images/moment-3.svg" alt="Слои волн на голубом фоне" loading="lazy"><span class="card__label">понимание</span></div>
+        <div class="card__body"><p>Однажды отдельные свойства и правила начинают работать вместе. Разметка, стили и структура перестают быть разрозненными кусочками.</p><p>Особенно приятно видеть, как аккуратная система заменяет набор случайных решений.</p></div>
+        <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить отметку «нравится»"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M19.5 33S2 22.2 2 11.5C2 2.5 13 0 19.5 9 26 0 37 2.5 37 11.5 37 22.2 19.5 33 19.5 33Z" fill="none" stroke="currentColor" stroke-width="2"/><path class="main-body" d="M19.5 30S4 20 4 11.5C4 4 13 2 19.5 11 26 2 35 4 35 11.5 35 20 19.5 30 19.5 30Z" fill="transparent"/><path class="core" d="M19.5 25C14 21 7 15 9 9c2-5 7-3 10.5 2C23 6 30 4 31 10c1 6-7 12-11.5 15Z" fill="transparent"/></g><path class="sparks" d="M19 1v-1M2 5 0 3M37 5l2-2" stroke="currentColor" stroke-width="2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">Новый ракурс</h2>
+        <div class="card__image-wrap"><img class="card__image filter-orbit" src="./images/moment-4.svg" alt="Пересекающиеся орбиты и круги на сиреневом фоне" loading="lazy"><span class="card__label">интерес</span></div>
+        <div class="card__body"><p>Адаптивность учит смотреть на интерфейс не только с одной стороны. Важно, чтобы содержание оставалось удобным на разных экранах.</p><p>Резиновая вёрстка помогает интерфейсу подстраиваться, а не бороться с размером окна.</p></div>
+        <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить отметку «нравится»"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M19.5 33S2 22.2 2 11.5C2 2.5 13 0 19.5 9 26 0 37 2.5 37 11.5 37 22.2 19.5 33 19.5 33Z" fill="none" stroke="currentColor" stroke-width="2"/><path class="main-body" d="M19.5 30S4 20 4 11.5C4 4 13 2 19.5 11 26 2 35 4 35 11.5 35 20 19.5 30 19.5 30Z" fill="transparent"/><path class="core" d="M19.5 25C14 21 7 15 9 9c2-5 7-3 10.5 2C23 6 30 4 31 10c1 6-7 12-11.5 15Z" fill="transparent"/></g><path class="sparks" d="M19 1v-1M2 5 0 3M37 5l2-2" stroke="currentColor" stroke-width="2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">Внимание к деталям</h2>
+        <div class="card__image-wrap"><img class="card__image filter-green" src="./images/moment-5.svg" alt="Графическая ветвь с листьями на зелёном фоне" loading="lazy"><span class="card__label">рост</span></div>
+        <div class="card__body"><p>Шрифты, отступы, контраст, состояния фокуса — детали складываются в общее впечатление. Доступность тоже часть хорошего дизайна.</p><p>Чем внимательнее относишься к мелочам, тем увереннее выглядит результат.</p></div>
+        <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить отметку «нравится»"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M19.5 33S2 22.2 2 11.5C2 2.5 13 0 19.5 9 26 0 37 2.5 37 11.5 37 22.2 19.5 33 19.5 33Z" fill="none" stroke="currentColor" stroke-width="2"/><path class="main-body" d="M19.5 30S4 20 4 11.5C4 4 13 2 19.5 11 26 2 35 4 35 11.5 35 20 19.5 30 19.5 30Z" fill="transparent"/><path class="core" d="M19.5 25C14 21 7 15 9 9c2-5 7-3 10.5 2C23 6 30 4 31 10c1 6-7 12-11.5 15Z" fill="transparent"/></g><path class="sparks" d="M19 1v-1M2 5 0 3M37 5l2-2" stroke="currentColor" stroke-width="2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">Момент ясности</h2>
+        <div class="card__image-wrap"><img class="card__image filter-sunset" src="./images/moment-6.svg" alt="Солнце с лучами над линией горизонта" loading="lazy"><span class="card__label">уверенность</span></div>
+        <div class="card__body"><p>Когда сложная задача наконец решается, появляется спокойная уверенность. Теперь уже понятно, как разбить её на части и с чего начать.</p><p>Этот опыт хочется сохранить как напоминание: настойчивость работает.</p></div>
+        <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить отметку «нравится»"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M19.5 33S2 22.2 2 11.5C2 2.5 13 0 19.5 9 26 0 37 2.5 37 11.5 37 22.2 19.5 33 19.5 33Z" fill="none" stroke="currentColor" stroke-width="2"/><path class="main-body" d="M19.5 30S4 20 4 11.5C4 4 13 2 19.5 11 26 2 35 4 35 11.5 35 20 19.5 30 19.5 30Z" fill="transparent"/><path class="core" d="M19.5 25C14 21 7 15 9 9c2-5 7-3 10.5 2C23 6 30 4 31 10c1 6-7 12-11.5 15Z" fill="transparent"/></g><path class="sparks" d="M19 1v-1M2 5 0 3M37 5l2-2" stroke="currentColor" stroke-width="2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">Своя система</h2>
+        <div class="card__image-wrap"><img class="card__image filter-grid" src="./images/moment-7.svg" alt="Геометрическая сетка с выделенным квадратом" loading="lazy"><span class="card__label">самостоятельность</span></div>
+        <div class="card__body"><p>Появляется привычка планировать работу, проверять гипотезы и не бояться документации. Это уже не просто повторение примеров, а собственные решения.</p><p>Умение разобраться самостоятельно — отдельная маленькая победа.</p></div>
+        <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить отметку «нравится»"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M19.5 33S2 22.2 2 11.5C2 2.5 13 0 19.5 9 26 0 37 2.5 37 11.5 37 22.2 19.5 33 19.5 33Z" fill="none" stroke="currentColor" stroke-width="2"/><path class="main-body" d="M19.5 30S4 20 4 11.5C4 4 13 2 19.5 11 26 2 35 4 35 11.5 35 20 19.5 30 19.5 30Z" fill="transparent"/><path class="core" d="M19.5 25C14 21 7 15 9 9c2-5 7-3 10.5 2C23 6 30 4 31 10c1 6-7 12-11.5 15Z" fill="transparent"/></g><path class="sparks" d="M19 1v-1M2 5 0 3M37 5l2-2" stroke="currentColor" stroke-width="2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">Закрывающий тег</h2>
+        <div class="card__image-wrap"><img class="card__image filter-finale" src="./images/moment-8.svg" alt="Многолучевая звезда на розовом фоне" loading="lazy"><span class="card__label">продолжение</span></div>
+        <div class="card__body"><p>Финал проекта — не конец обучения. Теперь есть основа, на которую можно опираться, и новые задачи, которые ещё предстоит освоить.</p><p>Важно оглянуться назад, заметить прогресс и оставить место для следующего шага.</p></div>
+        <div class="card__actions"><button class="card__icon-button" type="button" aria-label="Поставить отметку «нравится»"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M19.5 33S2 22.2 2 11.5C2 2.5 13 0 19.5 9 26 0 37 2.5 37 11.5 37 22.2 19.5 33 19.5 33Z" fill="none" stroke="currentColor" stroke-width="2"/><path class="main-body" d="M19.5 30S4 20 4 11.5C4 4 13 2 19.5 11 26 2 35 4 35 11.5 35 20 19.5 30 19.5 30Z" fill="transparent"/><path class="core" d="M19.5 25C14 21 7 15 9 9c2-5 7-3 10.5 2C23 6 30 4 31 10c1 6-7 12-11.5 15Z" fill="transparent"/></g><path class="sparks" d="M19 1v-1M2 5 0 3M37 5l2-2" stroke="currentColor" stroke-width="2"/></svg></button><button class="button card__like-button" type="button"><span class="button__text">Like</span></button></div>
+      </article>
+    </section>
+    <footer class="footer"><button class="button save-button" type="button" data-dialog-open><svg class="save-button__icon" aria-hidden="true"><use href="./svg/icons.svg#floppy"></use></svg><span class="button__text">Сохранить на память</span></button></footer>
+  </main>
+  <dialog class="dialog" aria-labelledby="dialog-title">
+    <div class="dialog__content"><svg class="dialog__icon" aria-hidden="true"><use href="./svg/icons.svg#floppy"></use></svg><p class="dialog__text" id="dialog-title">ВНИМАНИЕ: СОХРАНИТЬ ЭТОТ МОМЕНТ?</p></div>
+    <button class="button dialog__button" type="button" data-dialog-close><span class="button__text">ОК</span></button>
+  </dialog>
+  <script src="./scripts/like.js"></script>
+  <script src="./scripts/dialog.js"></script>
+</body>
 </html>
